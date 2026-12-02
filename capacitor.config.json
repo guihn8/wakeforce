@@ -1,0 +1,7 @@
+{
+  "appId": "com.wakeforce.app",
+  "appName": "Wakeforce",
+  "webDir": "www",
+  "backgroundColor": "#08090c",
+  "android": { "allowMixedContent": false }
+}
